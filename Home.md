@@ -15,6 +15,6 @@
 
 [Papers](https://numenta.com/papers/)
 
-[Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
+[Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)  
 [Continuous Online Sequence Learning with an Unsupervised Neural Network Model](http://www.mitpressjournals.org/doi/pdf/10.1162/NECO_a_00893)
 
