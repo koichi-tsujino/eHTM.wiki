@@ -6,7 +6,7 @@
 
 [NuPIC API Documentation](http://nupic.docs.numenta.org/)
 
-[papers & video](https://numenta.com/papers-videos-and-more/)
+[papers & video](https://numenta.com/papers-videos-and-more/)  
 [HTM school](https://numenta.org/htm-school/)
 
 [HTM basic video](https://numenta.com/papers-videos-and-more/resources/hierarchical-temporal-memory-basics-tutorial/)
